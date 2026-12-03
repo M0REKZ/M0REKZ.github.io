@@ -22,13 +22,13 @@
 
 [![Brain Evil webcomic](img/be-logo.png)](https://brain-evil.webcomic.ws/)
 
-[![Brain Evil: Dark World](img/bedw-logo.png)](BEDW/)
-
 [![SyobonKZ](SyobonKZ/logo.png)](SyobonKZ/)
 
 [![Kaizo Client](img/kzclient.webp)](Kaizo-Client/)
 
 ## Discontinued Projects:
+
+[![Brain Evil: Dark World](img/bedw-logo.png)](BEDW/)
 
 [![Kaizo-Insta](img/kz-insta.png)](Kaizo-insta/)
 
